@@ -17,7 +17,7 @@
 |---|---|
 | 机型芯片 | Apple **M5**,arm64 |
 | 系统 | macOS **26.6**(Build 25G72) |
-| 开发目录 | ~/DataBase/ClaudeCode/Project/GraphDigger(2026-10-01 从 ~/DataBase/ClaudeCode-Project/session-20260929 迁入) |
+| 开发目录 | ~/DataBase/Projects/GraphDigger |
 
 ### 1.2 已装工具链
 
@@ -41,7 +41,7 @@
 | pypi.org | ✅ 200 |
 | github.com | ✅ 200 |
 | static.crates.io | ⚠️ 403(直连受限;装 Rust 时建议配 rsproxy/tuna 镜像) |
-| Anthropic WebSearch/WebFetch | ❌ 会话内被策略拦截(curl 正常,调研继续走 curl) |
+| WebSearch/WebFetch | ❌ 会话内被策略拦截(curl 正常,调研继续走 curl) |
 
 ### 1.4 关键结论:SwiftUI 在本机"可写不可编"
 
